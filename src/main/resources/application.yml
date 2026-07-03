@@ -15,6 +15,6 @@ spring:
         type: SYNC
         instructions: "这个服务仅提供MCP服务器的测试"
         sse-endpoint: /sse
-        sse-message-endpoint: /mcp/message
+        sse-message-endpoint: /mcp/messages
         capabilities:
           tool: true
